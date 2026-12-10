@@ -1,0 +1,16 @@
+The 3D models (STEP, STL, 3MF) and the part data files (cc_enclosures/parts/,
+cc_enclosures/layouts/) of this repository are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+Copyright (c) 2026 Nunzio Raciti
+
+You may share and adapt them for any purpose, provided you give appropriate
+credit, provide a link to the license, and indicate if changes were made.
+
+Not covered by this license, nor by the MIT license of the code: the name
+Copper and Code, its logo and the "COPPER & CODE" wordmark (the artwork in
+logo/, and its inlay in the fronts' 3MF files). They remain the author's.
+Whoever publishes or sells a case derived from these models removes them:
+the library builds the same fronts without them (see README.md).
+
+Full text: https://creativecommons.org/licenses/by/4.0/legalcode

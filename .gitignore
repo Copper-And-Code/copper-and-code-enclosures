@@ -1,0 +1,24 @@
+# Generated
+build/
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Earlier, separate work on ST Discovery kits: it holds product pictures and screenshots that are
+# not ours to publish. Kept on disk only (owner, 2026-12-10).
+Linux-board/
+
+# Dated working notes (survey, handovers) with local paths: kept on disk only (owner, 2026-12-10).
+prompts/
+
+# Written by build123d-mcp's install_skill (Apache-2.0 text of that project): regenerate, don't commit.
+.claude/skills/b123d-modeling/
+.claude/settings.local.json
+
+# Product pictures and datasheet figures (sellers, Raspberry Pi): reference only, not ours
+# to publish.
+pictures/
+
+# Local helper to resume the Claude Code session.
+resume.sh
