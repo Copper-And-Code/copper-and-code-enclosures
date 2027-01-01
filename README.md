@@ -80,4 +80,7 @@ the microcontroller of the board these cases are for; the project is not part of
 uses public documentation only. It is not sponsored or endorsed by ST or by any other
 manufacturer named here; their names only identify the hardware.
 
+It is not affiliated with or endorsed by build123d or Raspberry Pi, whose
+names belong to their owners.
+
 Contributing: [CONTRIBUTING.md](CONTRIBUTING.md). Security: [SECURITY.md](SECURITY.md).
