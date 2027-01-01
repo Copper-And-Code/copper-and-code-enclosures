@@ -78,7 +78,7 @@ back does not depend on the logo.
 A personal, experimental project for makers. Its author works at STMicroelectronics, which makes
 the microcontroller of the board these cases are for; the project is not part of that work and
 uses public documentation only. It is not sponsored or endorsed by ST or by any other
-manufacturer named here; their names only identify the hardware.
+manufacturer of the boards and chips named here; their names only identify the hardware.
 
 It is not affiliated with or endorsed by build123d or Raspberry Pi, whose
 names belong to their owners.
